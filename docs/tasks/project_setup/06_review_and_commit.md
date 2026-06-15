@@ -30,14 +30,14 @@ Perform final review, resolve issues, verify quality gates, and commit the compl
 - [x] Meaningfulness of tests is reviewed.
 - [x] Coverage is reviewed.
 - [x] E2E setup is reviewed.
-- [ ] Changes are committed with an appropriate message.
+- [x] Changes are committed with an appropriate message.
 
 ## Verification
 
 - [x] Run full local quality gate.
-- [ ] Run `git status`.
-- [ ] Confirm only intended changes are staged.
-- [ ] Commit with `project_setup: <summary>`.
+- [x] Run `git status`.
+- [x] Confirm only intended changes are staged.
+- [x] Commit with `project_setup: <summary>`.
 
 ## Notes
 
@@ -45,7 +45,7 @@ The human owner should only need to inspect and merge the resulting commit.
 
 ## Completion
 
-- Status: Blocked
+- Status: Complete
 - Completed by: Codex
 - Completed at: 2026-06-15
-- Verification evidence: Review completed and documented. Docker-based quality gate passed: backend format, lint, tests, and coverage; frontend format, lint, typecheck, tests, coverage, and Playwright E2E; `docker compose config`; `docker compose build web`. Commit remains blocked because `.git` is an empty directory in this workspace, so `git status --short` reports `fatal: not a git repository`.
+- Verification evidence: Review completed and documented. Docker-based quality gate passed: backend format, lint, tests, and coverage; frontend format, lint, typecheck, tests, coverage, and Playwright E2E; `docker compose config`; `docker compose build web`. Local commit `f304747` created with message `project_setup: scaffold api and web foundations`. Push to `https://github.com/phadzizi/xpdf.git` is blocked by GitHub authorization for the active credential.

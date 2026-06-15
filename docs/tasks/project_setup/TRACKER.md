@@ -27,7 +27,7 @@ Create the initial xpdf project foundation with a REST API, frontend shell, deve
 - [x] `03_frontend_scaffold.md` - Add React/Vite frontend foundation.
 - [x] `04_quality_tooling.md` - Add formatting, linting, type checking, tests, and coverage tooling.
 - [x] `05_playwright_setup.md` - Add Playwright smoke test setup.
-- [ ] `06_review_and_commit.md` - Review, verify, and commit completed setup. Verification complete; commit blocked by missing Git repository.
+- [x] `06_review_and_commit.md` - Review, verify, and commit completed setup.
 
 ## Verification Matrix
 
@@ -45,12 +45,12 @@ Create the initial xpdf project foundation with a REST API, frontend shell, deve
 ## Review Status
 
 - Review file: `REVIEW.md`
-- Status: Completed; verification passed, commit blocked by missing Git repository
+- Status: Completed; verification passed
 
 ## Commit Status
 
-- Status: Blocked; this workspace has an empty read-only `.git` directory and `git status --short` fails with `fatal: not a git repository`.
-- Commit hash:
+- Status: Committed locally; push blocked by GitHub authorization. GitHub rejected `git push -u origin main` with `Permission to phadzizi/xpdf.git denied to piyazhe-tessl`.
+- Commit hash: `f304747`
 
 ## Notes
 
@@ -79,4 +79,5 @@ Verification run on 2026-06-15:
 - `docker compose exec -T web npm run test:e2e` passed with 2 Chromium dashboard smoke tests.
 - `docker compose config` passed.
 - `docker compose build web` passed, including the Playwright Chromium browser install layer.
-- `git status --short` is blocked because this workspace does not contain a valid Git repository.
+- `git commit -m "project_setup: scaffold api and web foundations"` created local commit `f304747`.
+- `git push -u origin main` was rejected by GitHub with `Permission to phadzizi/xpdf.git denied to piyazhe-tessl`.
