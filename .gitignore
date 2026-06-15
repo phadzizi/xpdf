@@ -1,0 +1,14 @@
+.coverage
+.idea/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+
+api/.venv/
+api/htmlcov/
+
+web/coverage/
+web/dist/
+web/node_modules/
+web/playwright-report/
+web/test-results/
